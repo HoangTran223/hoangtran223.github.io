@@ -125,7 +125,7 @@ Were you first Author?:
 No
 
 Name of Journal or Conference:
-Advances in Neural Information Processing Systems (NeurIPS 2025)
+Annual Conference on Neural Information Processing Systems (NeurIPS 2025)
 
 Number of Citations:
 12
