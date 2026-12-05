@@ -1,0 +1,167 @@
+Paste-ready fields for the publication form.
+Citation counts are from Google Scholar (Hoang Tran Vuong) on 5 Dec 2026.
+A blank cited-by count on that page is entered as 0.
+* marks equal contribution, as on the CV.
+First Author means your name is the first name on the paper.
+
+============================================================
+1
+============================================================
+Title:
+IMPACT: Importance-Aware Prefix Alignment for Cross-Tokenizer Knowledge Distillation
+
+Author(s):
+Hoang Tran Vuong*, Pham Khanh Chi*, Linh Ngo Van, Ngoc-Thanh Dinh, Thien Huu Nguyen
+
+Were you first Author?:
+Yes
+
+Name of Journal or Conference:
+AAAI Conference on Artificial Intelligence (AAAI 2027)
+
+Number of Citations:
+0
+
+URL:
+(not available)
+
+Publication Type:
+Conference
+
+Publication Status:
+Accepted
+
+============================================================
+2
+============================================================
+Title:
+A Survey on Knowledge Distillation of Vision-Language Models
+
+Author(s):
+Hoang Tran Vuong*, Dat Dao*, Pham Khanh Chi*, Minh-Phuc Truong*, Quyen Tran, Linh Ngo Van, Thien Huu Nguyen, Thanh-Toan Do, Trung Le
+
+Were you first Author?:
+Yes
+
+Name of Journal or Conference:
+Findings of the Association for Computational Linguistics: EMNLP 2026
+
+Number of Citations:
+0
+
+URL:
+https://aclanthology.org/2026.findings-emnlp.180/
+
+Publication Type:
+Conference
+
+Publication Status:
+Published
+
+============================================================
+3
+============================================================
+Title:
+f-Divergence Self-Play for Tabular Anomaly Detection via Large Language Models
+
+Author(s):
+Hoang Tran Vuong, Linh Ngo Van, Dang Nguyen, Thin Nguyen, Phuoc Nguyen, Mehrtash Harandi, Trung Le
+
+Were you first Author?:
+Yes
+
+Name of Journal or Conference:
+International Conference on Machine Learning (ICML 2026)
+
+Number of Citations:
+0
+
+URL:
+https://openreview.net/forum?id=YobXoHXLS7
+
+Publication Type:
+Conference
+
+Publication Status:
+Published
+
+============================================================
+4
+============================================================
+Title:
+MCW-KD: Multi-Cost Wasserstein Knowledge Distillation for Large Language Models
+
+Author(s):
+Hoang Tran Vuong, Tue Le, Quyen Tran, Linh Ngo Van, Trung Le
+
+Were you first Author?:
+Yes
+
+Name of Journal or Conference:
+AAAI Conference on Artificial Intelligence (AAAI 2026)
+
+Number of Citations:
+13
+
+URL:
+https://doi.org/10.1609/aaai.v40i39.40619
+
+Publication Type:
+Conference
+
+Publication Status:
+Published
+
+============================================================
+5
+============================================================
+Title:
+Token-Level Self-Play with Importance-Aware Guidance for Large Language Models
+
+Author(s):
+Tue Le, Hoang Tran Vuong, Quyen Tran, Linh Ngo Van, Mehrtash Harandi, Trung Le
+
+Were you first Author?:
+No
+
+Name of Journal or Conference:
+Advances in Neural Information Processing Systems (NeurIPS 2025)
+
+Number of Citations:
+12
+
+URL:
+https://openreview.net/forum?id=3VvdoCcVPU
+
+Publication Type:
+Conference
+
+Publication Status:
+Published
+
+============================================================
+6. HiCOT
+============================================================
+Title:
+HiCOT: Improving Neural Topic Models via Optimal Transport and Contrastive Learning
+
+Author(s):
+Hoang Tran Vuong*, Tue Le*, Tu Vu*, Tung Nguyen*, Linh Ngo Van, Dinh Viet Sang, Thien Huu Nguyen
+
+Were you first Author?:
+Yes
+
+Name of Journal or Conference:
+Findings of the Association for Computational Linguistics: ACL 2025
+
+Number of Citations:
+18
+
+URL:
+https://aclanthology.org/2025.findings-acl.715/
+
+Publication Type:
+Conference
+
+Publication Status:
+Published
