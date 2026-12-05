@@ -66,6 +66,9 @@ a:hover { color: var(--link-hover); }
 
 .page a.org:hover { text-decoration: none; }
 
+.page a.mentor,
+.page a.mentor:hover { text-decoration: none; }
+
 .page a.org-school,
 .page a.org-school:hover { color: #e87500; }
 
@@ -75,11 +78,6 @@ a:hover { color: var(--link-hover); }
 .page a.org-dream,
 .page a.org-dream:hover { color: #0a90b8; }
 
-.page .topic {
-  color: #007bff;
-  font-weight: 400;
-}
-
 html[data-theme="dark"] .page a.org-school,
 html[data-theme="dark"] .page a.org-school:hover { color: #f0a35a; }
 
@@ -88,8 +86,6 @@ html[data-theme="dark"] .page a.org-lab:hover { color: #6cb2ff; }
 
 html[data-theme="dark"] .page a.org-dream,
 html[data-theme="dark"] .page a.org-dream:hover { color: #3ec6e0; }
-
-html[data-theme="dark"] .page .topic { color: #6cb2ff; }
 
 img { max-width: 100%; }
 
