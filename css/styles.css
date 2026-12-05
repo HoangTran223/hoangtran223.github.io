@@ -59,6 +59,16 @@ a {
 
 a:hover { color: var(--link-hover); }
 
+.page .hl {
+  color: #e87500;
+  font-weight: 400;
+}
+
+.page a.hl:hover { color: #c45e00; }
+
+html[data-theme="dark"] .page .hl { color: #f0a35a; }
+html[data-theme="dark"] .page a.hl:hover { color: #ffc48a; }
+
 img { max-width: 100%; }
 
 .skip-link {
