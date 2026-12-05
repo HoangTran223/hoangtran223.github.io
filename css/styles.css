@@ -59,15 +59,37 @@ a {
 
 a:hover { color: var(--link-hover); }
 
-.page .hl {
-  color: #e87500;
+.page a.org {
+  font-weight: 400;
+  text-decoration: none;
+}
+
+.page a.org:hover { text-decoration: none; }
+
+.page a.org-school,
+.page a.org-school:hover { color: #e87500; }
+
+.page a.org-lab,
+.page a.org-lab:hover { color: #007bff; }
+
+.page a.org-dream,
+.page a.org-dream:hover { color: #0a90b8; }
+
+.page .topic {
+  color: #007bff;
   font-weight: 400;
 }
 
-.page a.hl:hover { color: #c45e00; }
+html[data-theme="dark"] .page a.org-school,
+html[data-theme="dark"] .page a.org-school:hover { color: #f0a35a; }
 
-html[data-theme="dark"] .page .hl { color: #f0a35a; }
-html[data-theme="dark"] .page a.hl:hover { color: #ffc48a; }
+html[data-theme="dark"] .page a.org-lab,
+html[data-theme="dark"] .page a.org-lab:hover { color: #6cb2ff; }
+
+html[data-theme="dark"] .page a.org-dream,
+html[data-theme="dark"] .page a.org-dream:hover { color: #3ec6e0; }
+
+html[data-theme="dark"] .page .topic { color: #6cb2ff; }
 
 img { max-width: 100%; }
 
