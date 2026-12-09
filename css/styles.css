@@ -76,7 +76,7 @@ a:hover { color: var(--link-hover); }
 .page a.org-lab:hover { color: #007bff; }
 
 .page a.org-dream,
-.page a.org-dream:hover { color: #0a90b8; }
+.page a.org-dream:hover { color: #7b2d8e; }
 
 html[data-theme="dark"] .page a.org-school,
 html[data-theme="dark"] .page a.org-school:hover { color: #f0a35a; }
@@ -85,7 +85,7 @@ html[data-theme="dark"] .page a.org-lab,
 html[data-theme="dark"] .page a.org-lab:hover { color: #6cb2ff; }
 
 html[data-theme="dark"] .page a.org-dream,
-html[data-theme="dark"] .page a.org-dream:hover { color: #3ec6e0; }
+html[data-theme="dark"] .page a.org-dream:hover { color: #e0a6ef; }
 
 img { max-width: 100%; }
 
@@ -279,6 +279,8 @@ html[data-theme="dark"] .author__urls .fa-github { color: #f0f6fc; }
   padding-bottom: 0.25rem;
   border-bottom: 1px solid var(--border);
 }
+
+.home h2 { font-size: 1.6rem; }
 
 .page h3 {
   font-family: var(--sans);
